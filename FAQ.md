@@ -1,4 +1,4 @@
-How to package electron app:
+How to package the app:
 #### Windows
 Run `npm run package:win` this will create a executable installation, an msi installation, and a stand-alone executable in the dist dirctory based on the version number in the package.json file.
 

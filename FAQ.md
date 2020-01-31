@@ -13,7 +13,7 @@ Ensure your Docker environment is set up appropriately. Run `npm run docker` to 
 
 Once the electron-builder environment is loaded, run `npm run package:linux` to create the Linux installations as you would in a full Linux environment.
 
-# **How to solve the Node server is not running issue**
+# **How to solve 'Node server is not running' issue**
 The port our app use may have already been taken, or being blocked by a firewall or some proxy settings.
 
 Please set up an enviroment variable 'AZURE_IOT_EXPLORER' with its value being an open port that the app can use and then restart the app.

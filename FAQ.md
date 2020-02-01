@@ -14,7 +14,7 @@ Ensure your Docker environment is set up appropriately. Run `npm run docker` to 
 Once the electron-builder environment is loaded, run `npm run package:linux` to create the Linux installations as you would in a full Linux environment.
 
 # **How to solve 'Port is in use'**
-The port our app use may have already been taken by another process, or possibly being blocked by a firewall or some proxy settings.
+The port our app use may have already been taken by another process, or possibly being blocked by some firewall or proxy settings.
 
 You can either free up the port or set up a custom port to use.
 

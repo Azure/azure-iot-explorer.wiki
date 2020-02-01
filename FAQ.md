@@ -18,7 +18,6 @@ The port our app use may have already been taken by another process, or possibly
 
 You can either free up the port or set up a custom port to use.
 
-To configure a custom port value, set environment variable 'AZURE_IOT_EXPLORER_PORT' to an available port number.                       
-For example in powershell, you can execute the following command: `[System.Environment]::SetEnvironmentVariable('AZURE_IOT_EXPLORER', '55883')`
+To configure a custom port value, set system environment variable 'AZURE_IOT_EXPLORER_PORT' to an available port number.                       
 
 

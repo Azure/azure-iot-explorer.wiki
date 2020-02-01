@@ -17,8 +17,8 @@ Once the electron-builder environment is loaded, run `npm run package:linux` to 
 The port our app use may have already been taken by another process, or being blocked by a firewall or some proxy settings.
 
 You can either free up the port or set up a custom port to use.
-In order to set up the port, add an enviroment variable 'AZURE_IOT_EXPLORER' with its value being an open port that the app can use and then restart the app.
 
+In order to set up the port, add an enviroment variable 'AZURE_IOT_EXPLORER' with its value being an open port that the app can use and then restart the app.                     
 For example in powershell, you can execute the following command: `[System.Environment]::SetEnvironmentVariable('AZURE_IOT_EXPLORER', '55883')`
 
 

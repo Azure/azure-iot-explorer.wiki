@@ -20,6 +20,8 @@ You can either free up the port or set up a custom port to use.
 
 To configure a custom port value, set system environment variable 'AZURE_IOT_EXPLORER_PORT' to an available port number.  
 
-Whenever the port value is updated, please remember to restart the app.                     
+Whenever the port value is updated, please remember to restart the app.
+
+Aside note, you may have to restart the app twice, as sometimes the previous process has not been completed stopped.             
 
 

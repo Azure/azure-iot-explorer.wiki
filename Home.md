@@ -1,6 +1,4 @@
-# Welcome to wiki!
-
-## Here is our feature list
+# Welcome to wiki! Check out our feature list
 ### Login in
     ✔️ Login in while IoT Hub connection string
     ✔️ Store multiple connection strings

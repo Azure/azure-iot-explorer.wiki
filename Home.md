@@ -38,7 +38,9 @@
 ### Plug and Play: Model resolution <br>
     ✔️ Resolve model definition from local folder
     ✔️ Resolve model definition from model repo
-    ✔️ Resolove model definition from connected device
+       ✔️ Resolve public model
+       ❌ Resolve company model
+    🚫 Resolve from connected device is no longer supported
     ✔️ Configure the order to resolve models
 
 ### Plug and Play: Model data visualization
@@ -49,6 +51,7 @@
         ✔️ Support simple types
         ✔️ Support complex types including enum, object, map
             ❌ map in map (nested map)
+            ❌ array type
 
 ### Plug and Play: Device interaction <br>
     ✔️ Populate property (readonly and writable) list with digital twin data

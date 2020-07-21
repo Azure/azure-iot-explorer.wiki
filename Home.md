@@ -64,8 +64,7 @@
            ✔️ Show PnP telemetry enriched with model definition and validation
            ✔️ Show raw PnP telemetry
            ✔️ Retrieve telemetry from hub's default event hub endpoint
-           ❌ Retrieve telemetry from custom endpoint
-               *Note: Custom event hub is only supported in generic telemetry tab not in PnP
+           ✔️ Retrieve telemetry from custom endpoint
 
 
 

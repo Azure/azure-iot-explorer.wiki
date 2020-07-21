@@ -53,10 +53,11 @@
     ✔️ Update writable property
         ✔️ Value validation
         ✔️ User friendly form
-        ✔️ Copyable json merge data
-        ✔️ Show writable property sync status
+        ✔️ Preview json patch payload
+        ✔️ Show writable property Ack metadata
     ✔️ Invoke command
         ✔️ User friendly form
+        ✔️ response validation
     ✔️ View telemetry
            ✔️ Show PnP telemetry enriched with model definition and validation
            ✔️ Show raw PnP telemetry

@@ -32,12 +32,6 @@
 ### Plug and Play: Model resolution <br>
     ✔️ Resolve model definition from local folder
     ✔️ Resolve model definition from model repo
-    ✔️ Resolove model definition from connected device
-    ✔️ Configure the order to resolve models
-
-### Plug and Play: Model resolution <br>
-    ✔️ Resolve model definition from local folder
-    ✔️ Resolve model definition from model repo
        ✔️ Resolve public model
        ❌ Resolve company model
     🚫 Resolve from connected device is no longer supported

@@ -63,10 +63,3 @@
            ✔️ Show raw PnP telemetry
            ✔️ Retrieve telemetry from hub's default event hub endpoint
            ✔️ Retrieve telemetry from custom endpoint
-
-
-
-
-
-
-Check out this video for a quick e2e [demo](https://youtu.be/Kd60fl-2NEI).

@@ -46,6 +46,7 @@
         ✔️ Support complex types including enum, object, map
             ❌ map in map (nested map)
             ❌ array type
+            ❌ custom schema defined outside of the dtdl same file
 
 ### Plug and Play: Device interaction <br>
     ✔️ Populate property (readonly and writable) list with digital twin data

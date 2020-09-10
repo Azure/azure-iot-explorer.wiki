@@ -42,11 +42,12 @@
     ✔️ Render the list of components a PnP device implements
     ✔️ Render the list of readonly properties, writable properties, commands
     ✔️ Render forms for writable properties, commands
-        ✔️ Support simple types
-        ✔️ Support complex types including enum, object, map
+        ✔️ Support primitive types
+        ✔️ Support complex types including enum, object, map, array
             ❌ map in map (nested map)
-            ❌ array type
             ❌ custom schema defined outside of the same dtdl file
+        ✔️ Support inline component
+        ❌ inheritence is not supported
 
 ### Plug and Play: Device interaction <br>
     ✔️ Populate property (readonly and writable) list with digital twin data

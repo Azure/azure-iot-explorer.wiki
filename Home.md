@@ -47,7 +47,7 @@
             ❌ map in map (nested map)
             ❌ custom schema defined outside of the same dtdl file
         ✔️ Support inline component
-        ❌ inheritence is not supported
+        ❌ Inheritence is not supported
 
 ### Plug and Play: Device interaction <br>
     ✔️ Populate property (readonly and writable) list with digital twin data

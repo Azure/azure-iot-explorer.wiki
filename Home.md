@@ -44,8 +44,9 @@
     ✔️ Render forms for writable properties, commands
         ✔️ Support primitive types
         ✔️ Support complex types including enum, object, map, array
-            ❌ map in map (nested map) would not be validated and rendered in UI friendly form, but viewable and editable in Json editor
-            ❌ custom schema defined outside of the same dtdl file
+            ❌ map in map (nested map)
+                    would not be validated and rendered in richUI form, but viewable and editable in Json editor
+            ❌ custom schema defined outside of the same dtdl file would not be retrieved
         ✔️ Support inline component
         ❌ Inheritence is not supported
 

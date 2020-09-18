@@ -42,7 +42,7 @@
     ✔️ Render the list of components a PnP device implements
     ✔️ Render the list of readonly properties, writable properties, commands
     ✔️ Render forms for writable properties, commands
-        ✔️ Support primitive types
+        ✔️ Support primitive types including boolean, date, dateTime, double, float, long, integer, time, duration, string
         ✔️ Support complex types including enum, object, map, array
             ❌ map in map (nested map)
                     would not be validated and rendered in richUI form, but viewable and editable in Json editor

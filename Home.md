@@ -4,7 +4,7 @@
     ✔️ Store multiple connection strings
     ❌ Authenticate through AAD
 
-### Device funcitonalities    
+### Device functionalities    
     ✔️ Show list of devices in IoT Hub
     ✔️ Device query by Id, status, and edge
     ✔️ Device CRUD

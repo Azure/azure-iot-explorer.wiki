@@ -51,7 +51,6 @@
             ❌ custom schema defined outside of the same dtdl file would not be retrieved
         ✔️ Support inline component
         ❌ Inheritence is not supported
-Please refer to [Digital Twins Definition Language](https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md
 
 ### Plug and Play: Device interaction <br>
     ✔️ Populate property (readonly and writable) list with digital twin data
@@ -69,3 +68,4 @@ Please refer to [Digital Twins Definition Language](https://github.com/Azure/ope
            ✔️ Show raw PnP telemetry
            ✔️ Retrieve telemetry from hub's default event hub endpoint
            ✔️ Retrieve telemetry from custom endpoint
+Please refer to [Digital Twins Definition Language](https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md)

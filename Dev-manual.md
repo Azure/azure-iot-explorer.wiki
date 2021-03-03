@@ -1,6 +1,7 @@
 # How to release
 pipeline link: https://msazure.visualstudio.com/One/_build?definitionId=118522&_a=summary
-You have two options
+
+You have two options to release Explorer
 1. Create a tag and push to github first. Version must start with v. For example, if version is '0.10.1' in package.json, you should create tag v0.10.1 . In this case, the pipeline will automatically create a draft release, all you need to do is tweak the release message a bit and publish it.
 2. Let the pipeline build finish, then download the signed artifects (Mac, Windows and Linux). Manually create a release (https://github.com/Azure/azure-iot-explorer/releases) and upload the artifects. A new tag needs to be created manually during creating the release, and the rule is the same as 1.
 

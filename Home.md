@@ -26,7 +26,7 @@
         ✔️ Module identity twin
             ✔️ View
             ❌ Edit
-            ❌ Direct method
+            ✔️ Direct method
     ❌ Edge
 
 ### Plug and Play: Model resolution <br>

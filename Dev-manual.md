@@ -6,7 +6,7 @@ You have two options to release Explorer
 * Or let the pipeline build finish, then download the signed artifects (Mac, Windows and Linux). Manually create a release (https://github.com/Azure/azure-iot-explorer/releases) and upload the artifects. A new tag needs to be created manually during creating the release, and the rule is the same as 1.
 
 # How to get download raw data
-* make get api call to **https://api.github.com/repos/azure/azure-iot-explorer/releases**
+* Make get api call to **https://api.github.com/repos/azure/azure-iot-explorer/releases**
 * Or utilize this site: https://githubstats0.firebaseapp.com/. The value for the two boxes are: azure and azure-iot-explorer
 
 

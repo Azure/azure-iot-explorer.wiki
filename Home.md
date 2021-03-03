@@ -27,7 +27,11 @@
             ✔️ View
             ❌ Edit
             ✔️ Direct method
-    ❌ Edge
+    ✔️ Edge
+        ✔️ See if a device is an Edge device
+        ❌ Create Edge device
+        ❌ Interact with Edge modules
+
 
 ### Plug and Play: Model resolution <br>
     ✔️ Resolve model definition from local folder

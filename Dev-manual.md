@@ -1,0 +1,52 @@
+# How to release
+pipeline link: https://msazure.visualstudio.com/One/_build?definitionId=118522&_a=summary
+You have two options
+1. Create a tag and push to github first. Version must start with v. For example, if version is '0.10.1' in package.json, you should create tag v0.10.1 . In this case, the pipeline will automatically create a draft release, all you need to do is tweak the release message a bit and publish it.
+2. Let the pipeline build finish, then download the signed artifects (Mac, Windows and Linux). Manually create a release (https://github.com/Azure/azure-iot-explorer/releases) and upload the artifects. A new tag needs to be created manually during creating the release, and the rule is the same as 1.
+
+# How to get download raw data
+make get api call to **https://api.github.com/repos/azure/azure-iot-explorer/releases**
+
+
+# How to debug Electron Main (Dev)
+### Problem Statement
+Electron Apps run some code in a main process that cannot be debugged through browser development tools.  The following instructions specify how to use Visual Studio Code to debug code running in the main process.
+
+### Steps
+* In the root folder of your repo -- create a folder named .vscode
+* Add a file entitled launch.json
+* Save the following contents to launch.json
+	
+`{
+	"version": "0.2.0",
+	"configurations":[{
+		"name": "Debug Main Process",
+		"type": "node",
+		"request": "launch",
+		"cwd": "${workspaceFolder}",
+		"runtimeExecutable": "${workspaceFolder}/node_modules/.bin/electron",
+		"windows": {
+			"runtimeExecutable": "${workspaceFolder}/node_modules/.bin/electron.cmd"
+		},
+	"args" : ["."],
+	"outputCapture": "std"
+	}]
+}`	
+* Click the Visual Studio Code 'Run' arrow button (Ctrl+Shift+D)
+* Click Node.js in the drop down 
+* Select your script from drop down (e.g.  Run Script: electron)
+* Place a breakpoint on the desired Javascript file (located on 'host' in IoT Explorer)
+* Click the green run arrow.
+
+_REF: https://www.electronjs.org/docs/tutorial/debugging-vscode_
+
+### What's currently utilize IPC:
+1. C2D message
+1. Retreive local folder
+1. Retreive local model defintion
+1. Telemetry
+1. Resolve model from public model repo
+
+
+
+

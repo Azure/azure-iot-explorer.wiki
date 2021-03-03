@@ -7,7 +7,7 @@ You have two options to release Explorer
 
 # How to get download raw data
 * Make get api call to https://api.github.com/repos/azure/azure-iot-explorer/releases
-* Or utilize this site: https://githubstats0.firebaseapp.com/. The value for the two boxes are: azure and azure-iot-explorer
+* Or utilize this site: https://githubstats0.firebaseapp.com/. The value for the two input boxes are: azure and azure-iot-explorer
 
 
 # How to debug Electron Main (Dev)

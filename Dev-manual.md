@@ -49,7 +49,8 @@ _REF: https://www.electronjs.org/docs/tutorial/debugging-vscode_
 1. Telemetry
 1. Resolve model from public model repo
 
-_Now the RBAC work is currently tabled til future sprints. _
+_Now the RBAC work is currently tabled til future sprints._
+
 _For local development, we are still spawning a local controller (using code from ServerBase.ts) while in electron mode, the above five calls are going through IPC channel._
 
 # Some stashed document for reference:

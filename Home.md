@@ -25,11 +25,12 @@
         ✔️ Module identity list and CRUD
         ✔️ Module identity twin
             ✔️ View
-            ❌ Edit
+            ✔️ Edit
             ✔️ Direct method
     ✔️ Edge
         ✔️ See if a device is an Edge device
         ❌ Create Edge device
+        ✔️ View Edge modules
         ❌ Interact with Edge modules
 
 
@@ -55,8 +56,8 @@
         ✔️ Support inline component
         ❌ Inheritence is not supported
 
-### Plug and Play: Device interaction <br>
-    ✔️ Populate property (readonly and writable) list with digital twin data
+### Plug and Play: Device interaction (📰 now support both device twin and module identity twin) <br>
+    ✔️ Populate property (readonly and writable)
         ✔️ Value validation
     ✔️ Update writable property
         ✔️ Value validation

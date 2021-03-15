@@ -18,7 +18,7 @@
         ✔️ Connect to custom event hub
         ✔️ Consumer group
         ✔️ View system property
-        ❌ message routing to service bus, storage blob etc.
+        ❌ Retreive message routed to service bus, storage blob etc.
     ✔️ Direct method
     ✔️ Cloud to device message
     ✔️ Module identity

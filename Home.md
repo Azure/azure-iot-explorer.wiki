@@ -36,8 +36,9 @@
 ### Plug and Play: Model resolution <br>
     ✔️ Resolve model definition from local folder
     ✔️ Resolve model definition from model repo
-       ✔️ Resolve public model
-       ❌ Resolve company model
+       ✔️ Resolve public model repo
+       ✔️ Resolve from configurable model repo
+       ❌ Resolve custom repo
     🚫 Resolve from connected device is no longer supported
     ✔️ Configure the order to resolve models
 

@@ -30,8 +30,7 @@
     ✔️ Edge
         ✔️ See if a device is an Edge device
         ❌ Create Edge device
-        ✔️ View Edge modules
-        ❌ Interact with Edge modules
+        ✔️ Limited Edge modules
 
 
 ### Plug and Play: Model resolution <br>

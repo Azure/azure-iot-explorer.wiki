@@ -67,6 +67,8 @@
     ✔️ Invoke command
         ✔️ User friendly form
         ✔️ response validation
+            ❌ map schema cannot be validated
+            ❌ inline dtdl schema cannot be validated
     ✔️ View telemetry
            ✔️ Show PnP telemetry enriched with model definition and validation
            ✔️ Show raw PnP telemetry

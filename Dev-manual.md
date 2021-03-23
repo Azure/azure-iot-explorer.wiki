@@ -54,6 +54,8 @@ _Now the RBAC work is currently tabled til future sprints._
 _For local development, we are still spawning a local controller (using code from ServerBase.ts) while in electron mode, the above five calls are going through IPC channel._
 
 # Some stashed document for reference:
+https://docs.microsoft.com/en-us/azure/iot-pnp/concepts-digital-twin
+
 https://microsoft.sharepoint.com/teams/IoTHubExtension/Shared%20Documents/Forms/AllItems.aspx?viewid=2817bd84%2D1e60%2D4e3c%2D997c%2D79f68f90f91e&id=%2Fteams%2FIoTHubExtension%2FShared%20Documents%2FAzure%20IoT%20Explorer
 
 

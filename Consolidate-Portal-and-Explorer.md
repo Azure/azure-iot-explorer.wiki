@@ -22,7 +22,7 @@
 1. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) should we only port dataplane functions to it?
 2. the code between browser and electron for the following scenarios has a lot of delta: local folder lookup, telemetry, AAD auth flow [4]
 4. can we maintain one code base that easily maintainable with all the if-elses/adaptors we need
-5. how to we make the cut as we are still actively contributing to portal?
+5. how do we make the cut as we are still actively contributing to portal?
 6. how much effort do we need to redesign explorer to be extensible enough that we can add large features?
 7. how much effort do we need to support what portal supports right now as a framework? (locale, theme, arm resource landing/picking, navigation, menu, national clouds etc.)
 6. are these efforts worth it for the sake of keeping a comprehensive electron app?

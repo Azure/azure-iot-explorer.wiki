@@ -3,7 +3,7 @@
 
 ## If we only keep portal, we need to solve the following:
 1. ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) can we maintain a separate simple app just for the sake of telemetry[1]?
-2. ![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+) can we accomadate users who only have connection strings available? can we figure out what those users normally need to acomplish and keep the bare minimum in electron?
+2. ![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+) can we accomadate users who only have connection strings available? can we figure out what those users normally need to accomplish and keep the bare minimum in electron?
 3. how soon can we remove json schema libaray's dependency, so we can add PnP functions into portal?
 4. ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) can we replace local folder lookup with something else like promoting DMR[2]?
 5. will we make the users who prefer a desktop experience unhappy?
@@ -11,7 +11,7 @@
 
 ## If we only keep explorer as a hosted site, we need to solve the following: 
 1. ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) can we maintain a separate simple app just for the sake of telemetry[1]?
-2. ![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+) can we accomadate users who only have connection strings available? can we figure out what those users normally need to acomplish and keep the bare minimum in electron?
+2. ![#ffff00](https://via.placeholder.com/15/ffff00/000000?text=+) can we accomadate users who only have connection strings available? can we figure out what those users normally need to accomplish and keep the bare minimum in electron?
 3. ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) can we replace local folder lookup with something else like promoting DMR[2]?
 4. ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) should we only port dataplane functions to it?
 5. will we make the users who prefer a desktop experience unhappy?

@@ -46,4 +46,10 @@
 
 [3] asking users to put in connection strings in the browser is a big NO
 
-[4]to make AAD work both for electron and hosted, the msal browser library only works for browser but not electron native app [MSAL](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues/3305) [Rick and Ashok's POC](https://github.com/chieftn/electron)
+[4]to make AAD work both for electron and hosted, the msal browser library only works for browser but not electron native app 
+
+[MSAL](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues/3305)
+
+[msal node electron example](https://github.com/AzureAD/microsoft-authentication-library-for-js)
+
+[Rick and Ashok's POC](https://github.com/chieftn/electron)

@@ -1,5 +1,5 @@
 # How to release
-pipeline link: https://msazure.visualstudio.com/One/_build?definitionId=118522&_a=summary
+pipeline link: https://dev.azure.com/azureiotdevxp/azure-iot-explorer/_build?definitionId=95
 
 You have two options to release Explorer
 * Create a tag and push to github first. Version must start with v. For example, if version is '0.10.1' in package.json, you should create tag v0.10.1 . In this case, the pipeline will automatically create a draft release, all you need to do is tweak the release message a bit and publish it.

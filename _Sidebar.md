@@ -1,3 +1,4 @@
 [Feature List](https://github.com/Azure/azure-iot-explorer/wiki/Feature-List) <br>
-[Dev Manual](https://github.com/Azure/azure-iot-explorer/wiki/Dev-manual)
-[FQA](https://github.com/Azure/azure-iot-explorer/wiki/FAQ)
+[Dev Manual](https://github.com/Azure/azure-iot-explorer/wiki/Dev-manual) <br>
+[FAQ](https://github.com/Azure/azure-iot-explorer/wiki/FAQ)
+[PBI](https://github.com/Azure/azure-iot-explorer/wiki/PBI)

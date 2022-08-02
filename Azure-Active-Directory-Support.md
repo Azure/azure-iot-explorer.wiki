@@ -18,5 +18,9 @@ Security Consulation is recommended because there is a decision that we need to 
 2. We don't have to write too many IPC boilerplate code.
 3. The node server is in the same user box as the client
 
+Some investigations we will be doing is MSAL at client side: <br>
+https://www.npmjs.com/package/@azure/msal-react<br>
+https://review.docs.microsoft.com/en-us/identity/microsoft-identity-platform/msal-js-wrapper-intro?branch=main
+
 ## High level design
 ## Detailed design

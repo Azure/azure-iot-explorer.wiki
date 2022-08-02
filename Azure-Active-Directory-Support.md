@@ -1,1 +1,22 @@
-Todo
+## Requirements
+Per security review, we will need to enable AAD auth flow. The requirement is as simple adding AAD support, but there are many implications we will go through in this doc.
+## What we will do
+We will allow users to login in through AAD. After the users has successfully logged in, we will present users with a list of subscriptions and the IoT hubs, so the users to pick and choose, and from where, they will be use the App as if they've added a IoT hub connnection string.
+## What we will not do (scope, limitations and considerations)
+We will not allow users to use a hybrid of both authentications, meanning they will either use AAD to login in, or use IoT Hub connnection strings. 
+Explictly, we have the following scenarios:
+1. First time users will pick AAD or Hub connection string. We will save their preference in Local Storage
+2. Returning users will be presented with either a connection string page or a button to login through AAD based on the preference they've picked before
+3. We will always provide a way for users to repick the preference.
+
+RBAC is not part of work scoped, but should be scoped as soon to follow. The reason being, once we enable AAD, we would allow users who disabled connection string to start using the app. Though connection string needs to be enabled in order to monitor event hub device telemetry (to be verified), which is the majority of what our users are doing. With this consideration, we are decoupling the RBAC working believing we are not making the current situation worse.
+
+The AAD authentication will only be enabled in Electron mode due to the MSAL library we are going to use in Node. In browser mode, we will not be able to use this auth flow (not through npm start). Please refer to the [Dev Manual](https://github.com/Azure/azure-iot-explorer/wiki/Dev-manual#how-to-debug-electron-main-dev) regarding to how to debug Electron.
+## Prerequisite
+Security Consulation is recommended because there is a decision that we need to make and we need to know if there is any security implications, and that is can we pass plain access token from Electron's node server back to the client side. We have the following reasoning:
+1. Passing the token back allow our code to converge earlier. 
+2. We don't have to write too many IPC boilerplate code.
+3. The node server is in the same user box as the client
+
+## High level design
+## Detailed design

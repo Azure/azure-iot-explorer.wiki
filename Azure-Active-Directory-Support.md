@@ -23,4 +23,14 @@ https://www.npmjs.com/package/@azure/msal-react<br>
 https://review.docs.microsoft.com/en-us/identity/microsoft-identity-platform/msal-js-wrapper-intro?branch=main
 
 ## High level design
+What we currently have:
+* We have a connection string list view for users to add/edit/delete IoT Hub connection strings.
+* When users add a new connection string, we will the connection string is stored in Local Storage, making the most recent one appearing to the top of the list (index 0).
+* Services will make use of first connection string from Local Storage to make API calls, by generating Sas token from it.
+
+What we need:
+* IPC will either broker the ARM token between node and client, or it will be fully responsible to grab hub listed by subscription, let user pick a hub, and get the key (connection string), so the rest of the logic can converge.
+* User will be able to choose login through AAD vs use Hub connection string.
+* By making the initial choice, the app will set a login a preference value in Local Storage. API calls in **service.ts will update accordingly grabing the right connection string.
+* User will be able to switch auth mode.
 ## Detailed design

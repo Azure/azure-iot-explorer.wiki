@@ -9,7 +9,7 @@ Explictly, we have the following scenarios:
 2. Returning users will be presented with either a connection string page or a button to login through AAD based on the preference they've picked before
 3. We will always provide a way for users to repick the preference.
 
-RBAC is not part of work scoped, but should be scoped as soon to follow. The reason being, once we enable AAD, we would allow users who disabled connection string to start using the app. Though connection string needs to be enabled in order to monitor event hub device telemetry (to be verified), which is the majority of what our users are doing. With this consideration, we are decoupling the RBAC working believing we are not making the current situation worse.
+RBAC is not part of work scoped, but should be scoped as soon to follow. The reason being, once we enable AAD, we would allow users who disabled connection string to start using the app. Though connection string needs to be enabled in order to monitor event hub device telemetry (to be verified), which is the majority of what our users are doing. With this consideration, we are decoupling the RBAC work believing we are not making the current situation worse.
 
 The AAD authentication will only be enabled in Electron mode due to the MSAL library we are going to use in Node. In browser mode, we will not be able to use this auth flow (not through npm start). Please refer to the [Dev Manual](https://github.com/Azure/azure-iot-explorer/wiki/Dev-manual#how-to-debug-electron-main-dev) regarding to how to debug Electron.
 ## Prerequisite

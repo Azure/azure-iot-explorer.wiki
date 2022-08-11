@@ -27,7 +27,15 @@ https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a
 Once your code is released:
 * Modify the dashboard query to pull from iotExplorerInsights instead of iotExplorerInsights_DEV
   * In the Azure portal, change the query scope and re-export the query using https://docs.microsoft.com/en-us/azure/azure-monitor/app/export-power-bi
-* ...
+* Republish the dashboard
 
-### How Current Data is Collected
-- 
+## How Current Data is Collected
+- Daily users
+- Views per page
+- Page view duration
+- User actions
+- Download data
+- Runtime exceptions
+- Internal vs external users
+- Percent not clicking the update banner
+- FetchDevices() server call data

@@ -1,5 +1,3 @@
-https://msit.powerbi.com/links/qQl2HXcYh7?ctid=72f988bf-86f1-41af-91ab-2d7cd011db47&pbi_source=linkShare
-
 ## Goal
 Collect telemetry data on how Azure IoT Explorer is used to make data-driven decisions about future work items.
 
@@ -30,12 +28,12 @@ Once your code is released:
 * Republish the dashboard
 
 ## How Current Data is Collected
-- Daily users
-- Views per page
-- Page view duration
-- User actions
-- Download data
-- Runtime exceptions
-- Internal vs external users
-- Percent not clicking the update banner
-- FetchDevices() server call data
+- Daily users - automatically collected by the Application Insights Javascript SDK, "Users are counted by using anonymous IDs stored in browser cookies. A single person using different browsers or machines will be counted as more than one user."
+- Views per page - a single PageView event is logged each time that page is loaded
+- Page view duration - logged by [@microsoft/applicationinsights-web](https://github.com/microsoft/ApplicationInsights-JS), see `autoTrackPageVisitTime`
+- User actions - a single CustomEvent called "user_action" is logged each time a button to perform a meaningful user action is clicked
+- Download data - pulled from https://api.github.com/repos/azure/azure-iot-explorer/releases
+- Runtime exceptions - auto collected by the Application Insights Javascript SDK, collects all uncaught exceptions in the application
+- Internal vs external users - logged as a CustomEvent called "internal_user" each time the app is started, internal users are anyone using the app on a Microsoft domain joined laptop, external users are everyone else
+- Percent not clicking the update banner - ratio of each time the update banner is displayed (CustomEvent called "update_banner:displayed") to each time the update banner is clicked (CustomEvent called "update_banner:clicked")
+- FetchDevices() server call data - CustomEvent "fetch_devices", logs the response from the server call unless the request fails to send, then it logs the status as N/A and the statusText is the error message

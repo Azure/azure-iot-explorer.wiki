@@ -32,10 +32,10 @@ What we currently have:
 * Services will make use of first connection string from Local Storage to make API calls, by generating Sas token from it.
 
 What we need:
-* IPC will either broker the ARM token between node and client, or it will be fully responsible to grab hub listed by subscription, let user pick a hub, and get the key (connection string), so the rest of the logic can converge.
 * User will be able to choose login through AAD vs use Hub connection string.
 * By making the initial choice, the app will set a login a preference value in Local Storage. API calls in **service.ts will update accordingly grabing the right connection string.
 * User will be able to switch auth mode.
+* In AAD mode, IPC will either broker the ARM token between node and client, or it will be fully responsible to grab hub listed by subscription, let user pick a hub, and get the key (connection string), so the rest of the logic can converge.
 ## Detailed design                                                                        
 
 ![image](https://user-images.githubusercontent.com/5489222/183572620-cbd5ab83-2bcd-45b4-931e-cc8d76dd00d7.png)

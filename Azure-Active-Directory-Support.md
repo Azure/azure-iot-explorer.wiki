@@ -28,7 +28,7 @@ Per the preliminary security review, since Explorer is an open source project, i
 ## High level design
 What we currently have:
 * We have a connection string list view for users to add/edit/delete IoT Hub connection strings.
-* When users add a new connection string, we will update the connection string is stored in Local Storage, making the most recent one appearing to the top of the list (index 0).
+* When users add a new connection string, we will update the connection string stored in Local Storage, making the most recent one appearing to the top of the list (index 0).
 * Services will make use of first connection string from Local Storage to make API calls, by generating Sas token from it.
 
 What we need:

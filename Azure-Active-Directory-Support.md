@@ -2,7 +2,7 @@
 Per security review, we will need to enable AAD auth flow. The requirement is as simple adding AAD support, but there are many implications we will go through in this doc.
 ## What we will do
 We will allow users to login in through AAD. After the users has successfully logged in, we will present users with a list of subscriptions and the IoT hubs, so the users to pick and choose, and from where, they will be use the App as if they've added a IoT hub connnection string.<br>
-As a preparation step, we need a first party app pre-authorized to ARM.
+As a preparation step, we need a first party app pre-authorized to ARM. Here is the [ICM](https://portal.microsofticm.com/imp/v3/incidents/details/325174954/home) we filed for this pre work.
 ## What we will not do (scope, limitations and considerations)
 We will not allow users to use a hybrid of both authentications, meanning they will either use AAD to login in, or use IoT Hub connnection strings. 
 Explictly, we have the following scenarios:

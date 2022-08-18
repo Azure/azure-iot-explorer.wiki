@@ -19,9 +19,9 @@ Security Consulation is recommended because there is a decision that we need to 
 2. We don't have to write too many IPC boilerplate code.
 3. The node server is in the same user box as the client
 
-Some investigations we will be doing is MSAL at client side (turns out it's not intended for electron): <br>
+~~Some investigations we will be doing is MSAL at client side (turns out it's not intended for electron): <br>
 https://www.npmjs.com/package/@azure/msal-react<br>
-https://review.docs.microsoft.com/en-us/identity/microsoft-identity-platform/msal-js-wrapper-intro?branch=main
+https://review.docs.microsoft.com/en-us/identity/microsoft-identity-platform/msal-js-wrapper-intro?branch=main~~
 
 Per the preliminary security review, since Explorer is an open source project, it does not need any formal approval on this sort of design choice, and we can always update accordingly as we go.
 

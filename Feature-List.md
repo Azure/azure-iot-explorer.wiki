@@ -1,7 +1,8 @@
 ### Login in
     ✔️ Login in while IoT Hub connection string
     ✔️ Store multiple connection strings
-    ❌ Authenticate through AAD
+    ✔️ Authenticate through AAD
+       ❌ DisableLocalAuth
 
 ### Device functionalities    
     ✔️ Show list of devices in IoT Hub

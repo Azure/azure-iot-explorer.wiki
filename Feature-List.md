@@ -2,7 +2,7 @@
     ✔️ Login in while IoT Hub connection string
     ✔️ Store multiple connection strings
     ✔️ Authenticate through AAD
-       ❌ DisableLocalAuth
+       ❌ DisableLocalAuth (a flag on the IoT hub resources that blocks connection via shared access keys)
 
 ### Device functionalities    
     ✔️ Show list of devices in IoT Hub

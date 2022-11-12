@@ -43,13 +43,10 @@ Electron Apps run some code in a main process that cannot be debugged through br
 _REF: https://www.electronjs.org/docs/tutorial/debugging-vscode_
 
 ### What's currently utilize IPC:
-1. C2D message
 1. Retreive local folder
 1. Retreive local model defintion
-1. Telemetry
+1. Telemetry (removing)
 1. Resolve model from public model repo
-
-_Now the RBAC work is currently tabled til future sprints._
 
 _For local development, we are still spawning a local controller (using code from ServerBase.ts) while in electron mode, the above five calls are going through IPC channel._
 

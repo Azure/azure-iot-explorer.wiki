@@ -6,7 +6,7 @@ Collect telemetry data on how Azure IoT Explorer is used to make data-driven dec
 https://msit.powerbi.com/groups/350e9805-0cf6-4f7c-b525-40477e281ec1/reports/ed90eca6-f15e-4ca7-bf0f-3b649a802d57?ctid=72f988bf-86f1-41af-91ab-2d7cd011db47&pbi_source=linkShare
 
 **iotExplorerInsights**: Azure Application Insights resource for collecting telemetry data
-https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/manasi/providers/microsoft.insights/components/iotExplorerInsights/overview
+https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/iotExplorerTelemetry/providers/microsoft.insights/components/iotExplorerInsights/overview
 
 **iotExplorerInsights_DEV**: Azure Application Insights resource for separating telemetry data logged in a development environment  
 ** use this when testing new telemetry logging  

@@ -10,7 +10,7 @@ https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a
 
 **iotExplorerInsights_DEV**: Azure Application Insights resource for separating telemetry data logged in a development environment  
 ** use this when testing new telemetry logging  
-https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/manasi/providers/microsoft.insights/components/iotExplorerInsights_DEV/overview
+https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/iotExplorerTelemetry/providers/microsoft.insights/components/iotExplorerInsights_DEV/overview
 
 **iotExplorerWorkspace**: Common Azure Log Analytics workspace that the two Application Insights feed into
 https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/manasi/providers/Microsoft.OperationalInsights/workspaces/iotExplorerWorkspace/Overview

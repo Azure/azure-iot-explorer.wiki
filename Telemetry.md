@@ -13,7 +13,7 @@ https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a
 https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/iotExplorerTelemetry/providers/microsoft.insights/components/iotExplorerInsights_DEV/overview
 
 **iotExplorerWorkspace**: Common Azure Log Analytics workspace that the two Application Insights feed into
-https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/manasi/providers/Microsoft.OperationalInsights/workspaces/iotExplorerWorkspace/Overview
+https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/a386d5ea-ea90-441a-8263-d816368c84a1/resourceGroups/iotExplorerTelemetry/providers/Microsoft.OperationalInsights/workspaces/iotExplorerWorkspace/Overview
 
 ### Adding Telemetry
 * Add logging code using [@microsoft/applicationinsights-web](https://github.com/microsoft/ApplicationInsights-JS) as reference

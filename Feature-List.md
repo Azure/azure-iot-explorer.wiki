@@ -38,7 +38,7 @@
     ✔️ Resolve model definition from model repo
        ✔️ Resolve public model repo
        ✔️ Resolve from configurable model repo
-       ❌ Resolve custom repo
+       ✔️ Resolve local repo following DRM convention
     🚫 Resolve from connected device is no longer supported
     ✔️ Configure the order to resolve models
 
@@ -50,11 +50,9 @@
         ✔️ Support primitive types
             including boolean, date, dateTime, double, float, long, integer, time, duration, string
         ✔️ Support complex types including enum, object, map, array
-            ❌ map in map (nested map)
-                    would not be validated and rendered in richUI form, but viewable and editable in Json editor
             ❌ custom schema defined outside of the same dtdl file would not be retrieved
         ✔️ Support inline component
-        ❌ Inheritence is not supported
+        ❌ Inheritence and reference is not supported
 
 ### Plug and Play: Device interaction (📰 now support both device twin and module identity twin) <br>
     ✔️ Populate property (readonly and writable)
@@ -67,7 +65,6 @@
     ✔️ Invoke command
         ✔️ User friendly form
         ✔️ response validation
-            ❌ map schema cannot be validated
             ❌ inline dtdl schema cannot be validated
     ✔️ View telemetry
            ✔️ Show PnP telemetry enriched with model definition and validation
